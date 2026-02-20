@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TokoKita - Belanja Mudah</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <h1 class="logo">TokoKita</h1>
+        <nav>
+          <a href="#produk">Produk</a>
+          <a href="#promo">Promo</a>
+          <a href="#kontak">Kontak</a>
+        </nav>
+        <button class="cart-btn" type="button">Keranjang (<span id="cart-count">0</span>)</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-content">
+          <div>
+            <p class="tag">Diskon hingga 50%</p>
+            <h2>Belanja kebutuhan harian jadi lebih hemat</h2>
+            <p>
+              Pilihan produk berkualitas, pengiriman cepat, dan harga bersahabat.
+            </p>
+            <a class="cta" href="#produk">Lihat Produk</a>
+          </div>
+          <div class="hero-card" id="promo">
+            <h3>Promo Hari Ini</h3>
+            <p>Gratis ongkir untuk pembelian minimal Rp150.000</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="produk" class="container products">
+        <h2>Produk Populer</h2>
+        <div class="grid">
+          <article class="product-card">
+            <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80" alt="Kaos polos" />
+            <h3>Kaos Polos Premium</h3>
+            <p>Nyaman dipakai seharian.</p>
+            <div class="price-row">
+              <span>Rp89.000</span>
+              <button class="add-cart" type="button">+ Keranjang</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=800&q=80" alt="Sepatu kasual" />
+            <h3>Sepatu Kasual Urban</h3>
+            <p>Desain modern untuk aktivitas harian.</p>
+            <div class="price-row">
+              <span>Rp249.000</span>
+              <button class="add-cart" type="button">+ Keranjang</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80" alt="Tas ransel" />
+            <h3>Tas Ransel Minimalis</h3>
+            <p>Cocok untuk kerja dan kuliah.</p>
+            <div class="price-row">
+              <span>Rp179.000</span>
+              <button class="add-cart" type="button">+ Keranjang</button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="kontak" class="footer">
+      <div class="container">
+        <p>© 2026 TokoKita. Hubungi kami: halo@tokokita.id</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
